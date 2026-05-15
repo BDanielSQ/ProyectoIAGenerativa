@@ -1,0 +1,62 @@
+/* RaptorX - estilos principales (mobile-first) */
+:root{
+  --bg:#0b0b0d;
+  --panel:#111217;
+  --muted:#9aa3b2;
+  --accent-green:#00ff8a;
+  --accent-cyan:#00e5ff;
+  --accent-purple:#b86bff;
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  font-family: 'Exo 2', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body.dark{background:linear-gradient(180deg,var(--bg),#070708);color:#e6eef6;margin:0}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.site-header{position:fixed;top:0;left:0;right:0;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);backdrop-filter:blur(6px);z-index:40}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.8rem 1rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:white;text-decoration:none}
+.logo{width:42px}
+.brand-text{font-weight:700;letter-spacing:1px}
+.main-nav{display:none;gap:1rem}
+.main-nav a{color:var(--muted);text-decoration:none;padding:.4rem .6rem;border-radius:8px}
+.main-nav a:hover{color:white;background:var(--glass)}
+.actions{display:flex;align-items:center;gap:.6rem}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:.5rem .8rem;border-radius:10px;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent-cyan),var(--accent-purple));color:#061019;border:none}
+.btn.cta{background:linear-gradient(90deg,var(--accent-green),var(--accent-cyan));color:#04110a}
+.btn.ghost{border:1px solid rgba(255,255,255,0.06);background:transparent}
+.mobile-toggle{display:inline-flex;padding:.4rem;border-radius:8px}
+.hero{padding-top:100px;padding-bottom:2rem;position:relative;overflow:hidden}
+.hero-inner{display:flex;flex-direction:column;gap:1.2rem;align-items:flex-start}
+.hero h1{font-size:2rem;margin:.2rem 0}
+.tagline{color:var(--accent-cyan);font-weight:600}
+.hero-copy{color:var(--muted);max-width:56ch}
+.cta-row{display:flex;gap:.6rem;margin-top:.8rem}
+.hero-visual{width:100%;display:flex;justify-content:center}
+.mockup img{width:220px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+.particle-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 10%, rgba(0,255,130,0.03), transparent 10%), radial-gradient(ellipse at 80% 80%, rgba(184,107,255,0.03), transparent 10%);pointer-events:none}
+.ticker{padding:.6rem 0;border-top:1px solid rgba(255,255,255,0.02);border-bottom:1px solid rgba(255,255,255,0.02);margin-top:1rem}
+.ticker-inner{display:flex;gap:1rem;overflow:auto;padding:.4rem}
+.ticker-item{min-width:140px;padding:.4rem .6rem;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.markets{padding:1.2rem 0}
+.markets-preview{overflow:auto}
+.table{width:100%;border-collapse:collapse}
+.table thead th{color:var(--muted);text-align:left;padding:.6rem}
+.table tbody td{padding:.6rem;border-top:1px solid rgba(255,255,255,0.03)}
+.price-up{color:var(--accent-green)}
+.price-down{color:#ff6b6b}
+.cards{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:1rem;border-radius:12px}
+.card h3{margin:.5rem 0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1rem}
+.stat{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:1rem;border-radius:12px;text-align:center}
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:1.2rem 0;margin-top:2rem}
+.footer-inner{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+.footer-links a{color:var(--muted);display:inline-block;margin-right:.6rem}
+.footer-bottom{padding-top:.6rem;text-align:center;color:var(--muted)}
+.cookie-banner{position:fixed;bottom:18px;right:18px;background:var(--panel);padding:.8rem 1rem;border-radius:12px;display:flex;gap:.8rem;align-items:center;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+@media(min-width:760px){.main-nav{display:flex}.mobile-toggle{display:none}.hero-inner{flex-direction:row}.cards{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(4,1fr)}.mockup img{width:340px}}
+/* small decorative footprint */
+.raptor-footprint{width:100%;height:36px;background-image:url('../img/raptor-footprint.svg');background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.06;margin:1rem 0}

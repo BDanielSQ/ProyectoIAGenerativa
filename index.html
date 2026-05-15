@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RaptorX — Evoluciona tu forma de invertir</title>
+  <meta name="description" content="RaptorX - Exchange de criptomonedas (demo). La velocidad del raptor, la solidez del fósil." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark">
+  <header class="site-header">
+    <rux-logo></rux-logo>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img\logo.svg" alt="RaptorX logo" class="logo">
+        <span class="brand-text">RaptorX</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Inicio</a>
+        <a href="pages\about.html">Nosotros</a>
+        <a href="pages\markets.html">Mercados</a>
+        <a href="pages\products.html">Productos</a>
+        <a href="pages\security.html">Seguridad</a>
+        <a href="pages\contact.html">Contacto</a>
+      </nav>
+      <div class="actions">
+        <button class="btn ghost">Iniciar sesión</button>
+        <button class="btn primary">Registrarse</button>
+        <button class="mobile-toggle" id="menuToggle"><i class="fa fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <h1>RaptorX</h1>
+          <p class="tagline">Evoluciona tu forma de invertir — La velocidad del raptor, la solidez del fósil</p>
+          <p class="hero-copy">Exchange de criptomonedas con diseño profesional y seguridad de nivel institucional. Plataforma demo con temática prehistórica y tecnología blockchain.</p>
+          <div class="cta-row">
+            <a href="#markets" class="btn cta">Operar ahora</a>
+            <a href="pages\products.html" class="btn ghost">Explorar productos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="mockup">
+            <img src="img\mockup-placeholder.png" alt="Mockup app" />
+          </div>
+        </div>
+      </div>
+      <div class="particle-overlay" aria-hidden="true"></div>
+    </section>
+
+    <section class="ticker" aria-label="Ticker">
+      <div class="container">
+        <div id="ticker" class="ticker-inner"></div>
+      </div>
+    </section>
+
+    <section id="markets" class="markets container">
+      <h2>Mercados destacados</h2>
+      <div class="markets-preview" id="marketsPreview"></div>
+    </section>
+
+    <section class="features container">
+      <h2>Características destacadas</h2>
+      <div class="cards">
+        <article class="card">
+          <i class="fa fa-bolt fa-2x accent"></i>
+          <h3>Trading rápido</h3>
+          <p>Motor de matching simulado para demostrar velocidad y experiencia de usuario cuidadosa.</p>
+        </article>
+        <article class="card">
+          <i class="fa fa-shield-alt fa-2x accent"></i>
+          <h3>Seguridad institucional</h3>
+          <p>2FA, cold storage y auditorías regulares (ficticias) para el demo.</p>
+        </article>
+        <article class="card">
+          <i class="fa fa-wallet fa-2x accent"></i>
+          <h3>RaptorWallet</h3>
+          <p>Billetera integrada para gestionar tus activos desde la plataforma.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="trust container">
+      <h2>Indicadores de confianza</h2>
+      <div class="stats">
+        <div class="stat"><strong id="usersCount">25k+</strong><span>Usuarios registrados</span></div>
+        <div class="stat"><strong id="volume">142M</strong><span>Volumen simulado (USD)</span></div>
+        <div class="stat"><strong id="coins">120+</strong><span>Criptomonedas disponibles</span></div>
+        <div class="stat"><strong>3</strong><span>Años en el mercado (demo)</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img\logo.svg" alt="RaptorX logo" class="logo small">
+        <p>RaptorX — Evoluciona tu forma de invertir</p>
+      </div>
+      <div class="footer-links">
+        <a href="pages\about.html">Nosotros</a>
+        <a href="pages\security.html">Seguridad</a>
+        <a href="pages\contact.html">Contacto</a>
+        <a href="pages\products.html">Productos</a>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Telegram"><i class="fa fa-paper-plane"></i></a>
+        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>Demo ficticio — Este sitio es un ejemplo y no constituye asesoramiento financiero.</small>
+    </div>
+  </footer>
+
+  <div id="cookieBanner" class="cookie-banner">
+    <p>Usamos cookies de demostración para mejorar la experiencia. Este sitio es ficticio.</p>
+    <button id="acceptCookies" class="btn small">Aceptar</button>
+  </div>
+
+  <script src="js\ticker.js"></script>
+  <script src="js\markets.js"></script>
+  <script src="js\main.js"></script>
+</body>
+</html>
